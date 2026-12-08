@@ -1,6 +1,6 @@
-# RPent Geometry 工具测试清单
+# RPent 工具测试清单
 
-这里汇总 RPent Geometry 工具的测试任务、测量目标和结果。
+这里汇总 RPent 工具的测试任务、测量目标和结果。
 
 ## LIBERO
 
